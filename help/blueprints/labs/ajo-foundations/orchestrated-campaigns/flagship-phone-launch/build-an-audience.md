@@ -31,7 +31,7 @@ Nas próximas etapas, você criará o público-alvo que deseja direcionar para a
 ![Criar rótulo de público definido como Linhas Ativas com o Apple](assets/build-an-audience-set-label.png)
 
 
-## Selecionar targeting dimension
+## targeting dimension Select
 
 A próxima etapa é selecionar a **Targeting dimension** (ou seja, qual tabela você deseja consultar). Execute as seguintes etapas:
 
@@ -41,7 +41,7 @@ A próxima etapa é selecionar a **Targeting dimension** (ou seja, qual tabela v
 
 2. No pop-up, procure e selecione a tabela denominada **dep-rel: Customer Line** e clique no botão **Confirm**.
 
-![Selecione a tabela dep-rel: Customer Line e clique em Confirmar](assets/build-an-audience-select-customer-line-table.png)
+![Select a tabela dep-rel: Customer Line e clique em Confirmar](assets/build-an-audience-select-customer-line-table.png)
 
 >[!NOTE]
 >
@@ -93,7 +93,7 @@ Agora é hora de escrever a lógica do público-alvo usando os atributos encontr
 
 1. Clique no botão **Adicionar condição** e selecione o esquema **dep-rel:** **Product \[Lookup]** clicando no ícone **>**
 
-   ![Selecione o esquema dep-rel: Product [Lookup] clicando no ícone >](assets/build-an-audience-select-product-lookup-schema.png)
+   ![Select o dep-rel: esquema [Lookup] do produto clicando no ícone >](assets/build-an-audience-select-product-lookup-schema.png)
 
 
 2. Procure o campo **Marca**, clique nos três pontos e selecione **Distribuição de valores**
@@ -102,9 +102,9 @@ Agora é hora de escrever a lógica do público-alvo usando os atributos encontr
 
 
 
-3. Observe os vários valores. Você só quer `Apple` e, felizmente, ele não tem 100 grafias diferentes. Clique no **campo do Apple** para selecioná-lo e, em seguida, clique no **botão Selecionar atributo e valor** no canto superior direito.
+3. Observe os vários valores. Você só quer `Apple` e, felizmente, ele não tem 100 grafias diferentes. Clique no **campo do Apple** para selecioná-lo e clique no **botão de valor e atributo do Select** no canto superior direito.
 
-   ![Valor do Apple selecionado com o botão Selecionar atributo e valor](assets/build-an-audience-select-apple-attribute-value.png)
+   ![Valor de Apple selecionado com atributo Select e botão de valor](assets/build-an-audience-select-apple-attribute-value.png)
 
    >[!NOTE]
    >
