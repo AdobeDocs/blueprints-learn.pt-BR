@@ -53,7 +53,7 @@ Agora que você entende um pouco sobre como o Adobe protege suas APIs e o que é
 ## Autenticar com o Postman
 
 1. Inicie o Postman e navegue até o diretório intitulado `IMS Authenticate` e abra a solicitação clicando nele
-1. Em seguida, no canto superior direito do Postman, você verá uma lista suspensa de ambientes. Selecione o ambiente `AEP Bootcamp` no menu suspenso
+1. Em seguida, no canto superior direito do Postman, você verá uma lista suspensa de ambientes. Select o ambiente `AEP Bootcamp` no menu suspenso
 1. Agora execute a chamada clicando no botão &quot;Send&quot;
 
 ![Solicitação do Postman após o envio da chamada de Autenticação IMS para gerar um token de acesso](assets/access-token-execute-ims-authenticate-request.png)
